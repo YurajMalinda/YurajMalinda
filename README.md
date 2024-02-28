@@ -5,10 +5,8 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yurajmalinda" alt="yurajmalinda" /></a> </p>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=YurajMalinda&theme=dracula&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=YurajMalinda&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YurajMalinda&theme=dracula&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+### 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=YurajMalinda&theme=dracula&no-frame=false&no-bg=false&margin-w=4)
 
 - 📫 How to reach me **yurajmalinda123@gmail.com**
 

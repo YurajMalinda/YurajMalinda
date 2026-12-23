@@ -25,20 +25,19 @@
 
 ### 🧰 Tech I work with
 
-**Languages:** TypeScript · JavaScript · Java · C# · Python · Dart · SQL
-**Frameworks:** React · Next.js · Node.js · Express · Spring Boot · ASP.NET Core · Laravel · TypeORM · Flutter
-**Data & cloud:** PostgreSQL · MySQL · MongoDB · Redis · AWS · Azure · DigitalOcean · Oracle Cloud · Firebase
-**DevOps:** Git · GitHub Actions · Docker · NGINX · PM2 · Linux · Datadog · Grafana k6
-**AI:** TensorFlow · scikit-learn · Claude Code · Cursor · GitHub Copilot
-
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,java,cs,py,react,nextjs,nodejs,spring,dotnet,postgres,mongodb,redis,aws,azure,docker,nginx,linux,githubactions,tensorflow&perline=10" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=ts,java,py,react,nextjs,nodejs,spring,postgres,mongodb,redis,aws,azure,docker,nginx,linux,githubactions&perline=8" alt="TypeScript, Java, Python, React, Next.js, Node.js, Spring Boot, PostgreSQL, MongoDB, Redis, AWS, Azure, Docker, NGINX, Linux, GitHub Actions" />
 </p>
 
-### 🎓 Education
+Also: C# / ASP.NET Core · Flutter · TypeORM · TensorFlow · scikit-learn · DigitalOcean · Oracle Cloud · Datadog · Claude Code · Cursor
 
-- **BSc (Hons) Computer Science, First Class**, University of Bedfordshire
-- **Graduate Diploma in Software Engineering**, Institute of Software Engineering (IJSE)
+### 🌱 Right now
+
+- Running production infrastructure and releases for a live multi-tenant platform
+- Sharpening my Java and Spring Boot for distributed systems
+- Building with AI tools every day, and exploring agentic AI
+
+🎓 BSc (Hons) Computer Science, First Class · University of Bedfordshire
 
 ---
 
